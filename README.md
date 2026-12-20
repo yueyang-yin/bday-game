@@ -39,3 +39,9 @@ This project uses Playwright for end-to-end regression tests, focused on story f
 ## Agent Skills Used
 - `imagegen`: Used to generate or edit art assets through the OpenAI Image API workflow.
 - `vercel-deploy`: Used when publishing the static site to Vercel.
+
+## License
+
+The author's original contributions are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
+The bundled [Phaser 3.80.1](src/vendor/phaser.min.js) remains under its original [MIT license](src/vendor/PHASER-LICENSE.md). Third-party dependencies and materials remain subject to their own licenses and terms. Previously released versions retain their applicable licenses.
